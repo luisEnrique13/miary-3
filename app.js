@@ -3,7 +3,7 @@ const yesBtn = document.querySelector('#yesBtn');
 yesBtn.addEventListener('click',function () {
     swal("SABIA QUE DIRIAS SI.!")
 .then((value) => {
-  swal(`ME HACES LA PERSONA MAS FELIZ: ${value}`);
+  swal(`ME HACES LA PERSONA MAS FELIZ);
 });
 });
 
